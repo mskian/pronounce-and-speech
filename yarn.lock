@@ -723,10 +723,10 @@ compromise-speech@^0.2.0:
   resolved "https://registry.yarnpkg.com/compromise-speech/-/compromise-speech-0.2.0.tgz#57a666c462844e911858052974937fb088102c12"
   integrity sha512-BclgAIma8P6uBEfCfemV15tXTnPGV5FQD06UrkacgAMTyEWIraTBmh7vBz/bc3KLNiGqRQBk/vkV5Pnuhiv3zg==
 
-compromise@^14.20.0:
-  version "14.20.0"
-  resolved "https://registry.yarnpkg.com/compromise/-/compromise-14.20.0.tgz#1460ab2322545d463ba7df6b467ca5a3845c9ccf"
-  integrity sha512-XFtjCI4hs8jde5uY/3KqlKQ12dt4h1mAYVPnss0o91ia0971VdluY4ZN9GlxbV9zI8DW2YP+NzGqpnsFFidenA==
+compromise@^14.21.0:
+  version "14.21.0"
+  resolved "https://registry.yarnpkg.com/compromise/-/compromise-14.21.0.tgz#6510b8f328d1028e20d6b8080242ee148b42874a"
+  integrity sha512-b33R1jm4wbJ2I/PmhrMmQkmYs9T5pcQ/KwbwPHt63Q4FN4n7F+otgarsHV9NSV0ijuaw0RHHg/MyK+E4sFpSzg==
   dependencies:
     efrt "2.9.0"
     suffix-thumb "6.1.0"
