@@ -44,7 +44,7 @@
   },
   "dependencies": {
     "compromise": "^14.21.0",
-    "compromise-speech": "^0.2.0",
+    "compromise-speech": "^0.2.1",
     "sanitize-html": "^2.18.2"
   }
 }
