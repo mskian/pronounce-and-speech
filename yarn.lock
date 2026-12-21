@@ -723,12 +723,12 @@ compromise-speech@^0.2.1:
   resolved "https://registry.yarnpkg.com/compromise-speech/-/compromise-speech-0.2.1.tgz#82f3999ebf171df12446a6752b35a926504b0054"
   integrity sha512-weUvwH5iJuwQtXewBAYJpghRbpxW9W52s/Ym3WN9nGr0whX14LWWEfDDrkj5cFIfDcKLfYhF3r6ImyiWrQVGcw==
 
-compromise@^14.21.0:
-  version "14.21.0"
-  resolved "https://registry.yarnpkg.com/compromise/-/compromise-14.21.0.tgz#6510b8f328d1028e20d6b8080242ee148b42874a"
-  integrity sha512-b33R1jm4wbJ2I/PmhrMmQkmYs9T5pcQ/KwbwPHt63Q4FN4n7F+otgarsHV9NSV0ijuaw0RHHg/MyK+E4sFpSzg==
+compromise@^14.22.0:
+  version "14.22.0"
+  resolved "https://registry.yarnpkg.com/compromise/-/compromise-14.22.0.tgz#94480173632e3242961f5b6da652e320f914cbeb"
+  integrity sha512-L9G26DAMPczOIpjObWAjRzJCd3BHC1Hmqo7gvrIgZ7HvcO5kbdP+zi0gbzJdDA29D8SKaPlHyr/ufHAAs9q+Qw==
   dependencies:
-    efrt "2.9.0"
+    efrt "2.9.1"
     suffix-thumb "6.1.0"
 
 concat-map@0.0.1:
@@ -838,10 +838,10 @@ eastasianwidth@^0.2.0:
   resolved "https://registry.yarnpkg.com/eastasianwidth/-/eastasianwidth-0.2.0.tgz#696ce2ec0aa0e6ea93a397ffcf24aa7840c827cb"
   integrity sha512-I88TYZWc9XiYHRQ4/3c5rjjfgkjhLyW2luGIheGERbNQ6OY7yTybanSpDXZa8y7VUP9YmDcYa+eyq4ca7iLqWA==
 
-efrt@2.9.0:
-  version "2.9.0"
-  resolved "https://registry.yarnpkg.com/efrt/-/efrt-2.9.0.tgz#8e56bfa5b1528bd5df5c4352e4533db3ef5905ce"
-  integrity sha512-ZMAvlcu4AfmtJ4K/0hs0uofVUZPSeLG/w4yOyZawQLl9YEy8iDKIxIIPsUAlS907clC7bgD17e73vi5unwNE/g==
+efrt@2.9.1:
+  version "2.9.1"
+  resolved "https://registry.yarnpkg.com/efrt/-/efrt-2.9.1.tgz#6ece97335c198c4ee963fd34ba62e99994e245c6"
+  integrity sha512-ncDcRJbkW+v9v1aDunbnZbMzSNpZQrjTK56d9Kp+OJKKMT/b0vKcQqVweiXPOKkc2V9yzk04fZbRzhWoJJwa/g==
 
 electron-to-chromium@^1.5.486:
   version "1.5.492"
